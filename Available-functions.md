@@ -1,2 +1,3 @@
 - `char* readline(char *prompt)`: lee la línea escrita por el usuario. nos encargamos nosotros de hacerle free al final. devuelve `NULL` si EOF o error
 - `void add_history(char *str)`: añade al final deñ historial la sentencia dada
+- `getenv(char *var)`: devuelve el valor de una variable de entorno dada, o `NULL` si no ha habido match
