@@ -9,3 +9,4 @@ eg. on command `sleep 10`, if `Ctrl+C` is pressed, the error code returned is 12
 
 https://adminschoice.com/exit-error-codes-in-bash-and-linux-os/
 https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html
+https://tldp.org/LDP/abs/html/exitcodes.html
