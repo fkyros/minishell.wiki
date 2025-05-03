@@ -7,6 +7,7 @@
 
 ## Online recommended testers
 
-- https://github.com/BEQSONA-cmd/Minishell_Tester
+- https://github.com/thallard/minishell_tester
 - https://github.com/zstenger93/42_minishell_tester
-- https://github.com/LucasKuhn/minishell_tester
+- https://github.com/MrSloth-dev/minishell_tester
+- https://github.com/Adrian-REH/minishell/tree/main/test
