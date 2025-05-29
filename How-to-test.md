@@ -11,3 +11,5 @@
 - https://github.com/zstenger93/42_minishell_tester
 - https://github.com/MrSloth-dev/minishell_tester
 - https://github.com/Adrian-REH/minishell/tree/main/test
+
+- https://notepad.pw/markdown/EFYDveZKNEfkLkG9Lb40
